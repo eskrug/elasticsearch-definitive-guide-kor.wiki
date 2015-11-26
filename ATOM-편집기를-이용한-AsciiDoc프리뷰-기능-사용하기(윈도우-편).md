@@ -13,9 +13,9 @@ https://atom.io/
 5. [asciidoc-preview]의 인스톨이 완료되면, [language-asciidoc]도 함께 넣어줍니다.
  (추가하지 않으셔도 Preview기능만 이용하시기에는 문제없습니다.)
 
-6. 메뉴에서 [Packages] > [AsciiDoc] > [Toggle Preview]메뉴가 표시되는지 확입니다.
+6. 메뉴에서 [Packages] > [AsciiDoc] > [Toggle Preview]메뉴가 표시되는지 확인합니다.
 
-7. AsciiDoc형식의 파일을 열어서 Preview기능을 확입합니다.
+7. AsciiDoc형식의 파일을 열어서 Preview기능을 확인합니다.
 실행방법은 메뉴에서 [Packages] > [AsciiDoc] > [Toggle Preview] 를 실행하거나 [Ctrl]+[Shift]+[A]키를 누릅니다.
  
 
