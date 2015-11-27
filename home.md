@@ -14,4 +14,6 @@ Elasticsearch The Definitive Guide 한글화 프로젝트입니다.
 
 asciidoc 사용법과 컴파일 방법은 https://github.com/elasticsearch-kr/docs 리파지토리에서 확인 하시기 바랍니다.
 
-궁금하신 점 있으시면 슬랙의 #docs 채널로 질문 주세요.
+번역이 끝난 장에 대해서는 입력하신 분과 다른 분이 해당 장을 리뷰 하는 방식으로 진행하고요, master 브랜치와 korean-transltae 브랜치를 번갈아 가며 확인 하는 방식으로 하면 될 것 같습니다.
+
+궁금하신 점 있으시면 슬랙의 #docs 채널이나 DM으로 질문 주세요.
