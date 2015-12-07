@@ -4,7 +4,7 @@ Elasticsearch The Definitive Guide 한글화 프로젝트입니다.
 
 프로젝트에 참여하는 분들은 슬랙에 공유되어 있는 구글 스프레드시트의 *definitive Guide* 탭에서 자신이 맡을 부분의 `담당자1(작성)` 칼럼에 이름을 적고 해당하는 asciidoc 파일의 번역을 진행 해 주시면 됩니다.
 
-작업은 먼저 이 깃헙 리파지토리를 데스크탑에 clone 하신 후에, korean-translate 브랜치로부터 다른 브랜치와 중복되지 않을 자신만의 이름으로 브런치를 따서 작업 하시면 됩니다. 작업이 완료 되면 korean-translate 브랜치로 merget 작업을 진행 한 뒤 최종적으로 master에 반영하는 형식으로 진행을 하게 됩니다.
+작업은 먼저 이 깃헙 리파지토리를 데스크탑에 clone 하신 후에, korean-translate 브랜치로부터 다른 브랜치와 중복되지 않을 자신만의 이름으로 브런치를 따서 작업 하시면 됩니다. 작업이 완료 되면 korean-translate 브랜치로 merge 작업을 진행 한 뒤 최종적으로 master에 반영하는 형식으로 진행을 하게 됩니다.
 
 깃 사용법은 아래 페이지들을 참고하시면 도움이 됩니다.
 - 생활코딩 : https://opentutorials.org/course/1492
